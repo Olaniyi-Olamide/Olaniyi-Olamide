@@ -1,4 +1,4 @@
-# Hi, I'm Olamide 👋
+# Hi, I'm Olaniyi Olamide 👋
 
 ### Frontend Developer | Computer Science Student
 
