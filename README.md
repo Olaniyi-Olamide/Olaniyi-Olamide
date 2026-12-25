@@ -4,9 +4,9 @@
 
 I build responsive, user-friendly web applications with a focus on clean code, thoughtful UI, and maintainable solutions.
 
-\<p align="left">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&pause=1500&color=8B949E&width=420&lines=Frontend+Development;Building+with+React+%26+TypeScript;Always+learning%2C+always+building](https://readme-typing-svg.demolab.com?font=Inter\&weight=500\&size=16\&pause=1500\&color=8B949E\&width=420\&lines=Frontend+Development;Building+with+React+%26+TypeScript;Always+learning%2C+always+building)" alt="Typing SVG" />
-\</p>
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&pause=1500&color=8B949E&width=420&lines=Frontend+Development;Building+with+React+%26+TypeScript;Always+learning%2C+always+building" alt="Typing SVG" />
+</p>
 
 ---
 
@@ -49,22 +49,32 @@ I enjoy turning designs into functional interfaces, exploring modern frontend te
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-
 ---
 
 ### GitHub Statistics
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Olaniyi-Olamide&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Olaniyi-Olamide\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" alt="GitHub Statistics" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Olaniyi-Olamide&layout=compact&hide_border=true&theme=transparent&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Olaniyi-Olamide\&layout=compact\&hide_border=true\&theme=transparent\&langs_count=8)" alt="Top Languages" /> \</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Olaniyi-Olamide&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Olaniyi-Olamide&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Top Languages" />
+</p>
 
-\<p align="center">   \<img width="90%" src="[https://streak-stats.demolab.com?user=Olaniyi-Olamide&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=Olaniyi-Olamide\&theme=transparent\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=Olaniyi-Olamide&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
 ---
 
 ### Coding Activity
 
-\<p align="center">   \<a href="[https://wakatime.com/@018de792-5bba-4ac7-921b-7a4ef56594e9](https://wakatime.com/@018de792-5bba-4ac7-921b-7a4ef56594e9)">     \<img src="[https://wakatime.com/badge/user/018de792-5bba-4ac7-921b-7a4ef56594e9.svg](https://wakatime.com/badge/user/018de792-5bba-4ac7-921b-7a4ef56594e9.svg)" alt="WakaTime Badge" />   \</a> \</p>
+<p align="center">
+  <a href="https://wakatime.com/@018de792-5bba-4ac7-921b-7a4ef56594e9">
+    <img src="https://wakatime.com/badge/user/018de792-5bba-4ac7-921b-7a4ef56594e9.svg" alt="WakaTime Badge" />
+  </a>
+</p>
 
-\<p align="center">   \<img width="90%" src="[https://github-readme-stats.vercel.app/api/wakatime?username=Notbadthoo&hide_border=true&theme=transparent&layout=compact](https://github-readme-stats.vercel.app/api/wakatime?username=Notbadthoo\&hide_border=true\&theme=transparent\&layout=compact)" alt="WakaTime Coding Activity" /> \</p>
+<p align="center">
+  <img width="90%" src="https://github-readme-stats.vercel.app/api/wakatime?username=Notbadthoo&hide_border=true&theme=transparent&layout=compact" alt="WakaTime Coding Activity" />
+</p>
 
 ---
 
@@ -72,20 +82,20 @@ I enjoy turning designs into functional interfaces, exploring modern frontend te
 
 I'm always interested in connecting with fellow developers, exchanging ideas, and exploring opportunities to learn and grow.
 
-\<p align="left">
-&#x20; \<a href="[https://linkedin.com/in/olaniyi-olamide](https://linkedin.com/in/olaniyi-olamide)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="[https://x.com/notbadthoo](https://x.com/notbadthoo)">
-&#x20;   \<img src="[https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=flat-square\&logo=x\&logoColor=white)" alt="X" />
-&#x20; \</a>
-&#x20; \<a href="[https://olamideolaniyi.netlify.app](https://olamideolaniyi.netlify.app)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-6366F1?style=flat-square&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-6366F1?style=flat-square\&logo=googlechrome\&logoColor=white)" alt="Portfolio" />
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://linkedin.com/in/olaniyi-olamide">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/notbadthoo">
+    <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="https://olamideolaniyi.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Always learning. Always building.\</i>
-\</p>
+<p align="center">
+  <i>Always learning. Always building.</i>
+</p>
