@@ -83,13 +83,13 @@ I enjoy turning designs into functional interfaces, exploring modern frontend te
 I'm always interested in connecting with fellow developers, exchanging ideas, and exploring opportunities to learn and grow.
 
 <p align="left">
-  <a href="https://linkedin.com/in/olaniyi-olamide">
+  <a href="https://linkedin.com/in/olaniyi-olamide-264557366/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://x.com/notbadthoo">
     <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
   </a>
-  <a href="https://olamideolaniyi.netlify.app">
+  <a href="https://olamide-portfolio-ten.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
 </p>
